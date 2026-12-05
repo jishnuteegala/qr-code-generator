@@ -41,7 +41,7 @@ pytest==9.1.1
     #   pytest-cov
     #   pytest-mock
     #   qr-code-generator (pyproject.toml)
-pytest-cov==7.0.0
+pytest-cov==7.1.0
     # via qr-code-generator (pyproject.toml)
 pytest-mock==3.15.1
     # via qr-code-generator (pyproject.toml)
