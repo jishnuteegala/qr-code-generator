@@ -4,11 +4,6 @@
 #
 #    pip-compile --constraint=requirements.txt --extra=test --output-file=requirements-dev.txt --strip-extras pyproject.toml
 #
-colorama==0.4.6
-    # via
-    #   -c requirements.txt
-    #   pytest
-    #   qrcode
 coverage==7.13.5
     # via pytest-cov
 et-xmlfile==2.0.0
@@ -31,7 +26,7 @@ pandas==2.3.3
     # via
     #   -c requirements.txt
     #   qr-code-generator (pyproject.toml)
-pillow==12.1.1
+pillow==13.0.0
     # via
     #   -c requirements.txt
     #   qr-code-generator (pyproject.toml)
