@@ -50,8 +50,9 @@ class PathValidator:
 
     @staticmethod
     def is_absolute_path(value: str) -> bool:
+        import ntpath
         import os
-        return os.path.isabs(value)
+        return os.path.isabs(value) or ntpath.isabs(value)
 
     @staticmethod
     def validate_and_sanitize_path(value: str, allowed_root: Optional[str] = None) -> tuple[str, Optional[str]]:
