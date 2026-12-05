@@ -4,8 +4,6 @@
 #
 #    pip-compile --output-file=requirements.txt --strip-extras pyproject.toml
 #
-colorama==0.4.6
-    # via qrcode
 et-xmlfile==2.0.0
     # via openpyxl
 numpy==2.3.5
@@ -14,7 +12,7 @@ openpyxl==3.1.5
     # via qr-code-generator (pyproject.toml)
 pandas==2.3.3
     # via qr-code-generator (pyproject.toml)
-pillow==12.1.1
+pillow==13.0.0
     # via qr-code-generator (pyproject.toml)
 python-dateutil==2.9.0.post0
     # via pandas
